@@ -1,6 +1,8 @@
 # Autonomous Predictive Vehicle Health & Maintenance System  
 *(EY Techathon 6.0 – Challenge III: Automotive | Hero + Mahindra & Mahindra)*
 
+*Deplyed Link = https://ey-hackthon.vercel.app/*
+
 ## Overview
 This project presents an **AI-driven autonomous vehicle health and predictive maintenance platform** designed to proactively monitor vehicle components, simulate real-world trips, and prevent unexpected failures.
 
